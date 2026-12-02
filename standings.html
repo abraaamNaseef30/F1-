@@ -1,0 +1,44 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>F1 Championship Standings</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>FORMULA 1</h1>
+        <p>2026 Championship Standings</p>
+        <nav>
+            <a href="index.html">Teams & Drivers</a>
+            <a href="standings.html">Championship Standings</a>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Championship Standings</h2>
+
+        <button id="driverButton">Driver Standings</button>
+        <button id="teamButton">Team Standings</button>
+
+        <h3 id="standingsTitle">Driver Championship</h3>
+        <p id="status"></p>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Position</th>
+                    <th>Name</th>
+                    <th>Points</th>
+                    <th>Wins</th>
+                </tr>
+            </thead>
+            <tbody id="standings"></tbody>
+        </table>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

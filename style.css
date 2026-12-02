@@ -1,0 +1,125 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #15151e;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    background: #e10600;
+    padding: 25px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 42px;
+    margin: 0;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+main {
+    max-width: 1200px;
+    margin: auto;
+    padding: 30px;
+    text-align: center;
+}
+
+#teams, #drivers {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 20px;
+    margin-top: 25px;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+.team-card, .driver-card {
+    background: #272733;
+    border-top: 5px solid #e10600;
+    border-radius: 10px;
+    padding: 25px;
+    color: white;
+}
+
+.team-card {
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.team-card:hover {
+    transform: translateY(-5px);
+    background: #383846;
+}
+
+button {
+    background: #e10600;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    margin: 10px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background: #b00500;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 25px;
+    background: #272733;
+}
+
+th {
+    background: #e10600;
+}
+
+th, td {
+    padding: 15px;
+    border-bottom: 1px solid #444;
+}
+
+tr:hover {
+    background: #383846;
+}
+
+a {
+    color: #ff9999;
+}
+
+@media (max-width: 600px) {
+    main {
+        padding: 15px;
+    }
+
+    th, td {
+        padding: 8px;
+    }
+}
